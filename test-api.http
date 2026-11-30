@@ -1,0 +1,11 @@
+### 测试用户注册
+POST http://localhost:8080/api/users/register
+Content-Type: application/json
+
+{
+	"username": "student001",
+	"password": "123456",
+	"realName": "张三",
+	"email": "student001@example.com",
+	"phone": "13800138000"
+}
